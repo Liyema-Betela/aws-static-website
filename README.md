@@ -32,6 +32,20 @@ The deployment workflow follows this process:
 9. CloudFront cache is automatically invalidated.
 10. Visitors receive the updated website through CloudFront.
 
+## Project Screenshots
+
+### Live Portfolio Website
+![Live Portfolio Website](screenshots/Live%20portfolio%20website.png)
+
+### Successful GitHub Actions Deployment
+![Successful GitHub Actions Deployment](screenshots/Successful%20GitHub%20Actions%20deployment.png)
+
+### AWS CloudFront Distribution
+![AWS CloudFront Distribution](screenshots/AWS%20CloudFront%20distribution.png)
+
+### GitHub Pull Request
+![GitHub Pull Request](screenshots/GitHub%20Pull%20Request.png)
+
 ## AWS Services Used
 
 | Service | Purpose |
